@@ -1,0 +1,18 @@
+[active]
+profile = "home"
+
+[profiles.home]
+provider = "openai_compatible"
+label = "Home / OpenAI"
+base_url = "https://api.openai.com/v1"
+model = "gpt-4.1-mini"
+auth_env_var = "OPENAI_API_KEY"
+environment = "home"
+
+[profiles.work]
+provider = "openai_compatible"
+label = "Work / Eliza"
+base_url = "https://eliza.internal.example/v1"
+model = "gpt-4.1-mini"
+auth_env_var = "ELIZA_JWT"
+environment = "prod"

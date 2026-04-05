@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trend-lens"
+version = "0.1.0"
+description = "Local-first analytical app for investigating Treasury and Fed transaction disturbances."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "bokeh>=3.4.0",
+  "httpx>=0.27.0",
+  "numpy>=1.26.0",
+  "panel>=1.4.0",
+  "polars>=1.8.0",
+  "pyarrow>=17.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+trend-lens = "trend_lens.main:main"
+
+[tool.setuptools.packages.find]
+include = ["trend_lens*"]
